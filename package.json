@@ -1,0 +1,27 @@
+{
+  "name": "workout-app",
+  "version": "1.0.0",
+  "private": true,
+  "description": "세트 기록, 휴식 타이머, 성장 그래프를 담은 개인용 헬스 기록 웹앱",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^6.0.1",
+    "@fontsource/black-han-sans": "^6.0.0",
+    "@fontsource/ibm-plex-sans-kr": "^6.0.0",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

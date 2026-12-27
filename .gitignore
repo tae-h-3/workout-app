@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
+.env*
+
+# 개인 운동 기록 백업 파일은 공개 저장소에 올리지 않는다
+workout-backup*.json
